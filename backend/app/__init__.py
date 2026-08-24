@@ -1,0 +1,1 @@
+"""SmartFert FastAPI backend."""

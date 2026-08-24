@@ -1,0 +1,2 @@
+backend/ml_artifacts/model_application_rate.pkl filter=lfs diff=lfs merge=lfs -text
+backend/ml_artifacts/model_npk.pkl filter=lfs diff=lfs merge=lfs -text
